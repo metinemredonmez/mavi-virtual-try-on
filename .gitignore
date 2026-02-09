@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# ML
+ml/checkpoints/*.pth
+ml/checkpoints/*.pt
+ml/checkpoints/*.safetensors
+*.onnx
+*.trt
+
+# Node
+node_modules/
+.next/
+out/
+.vercel
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local storage
+storage/
+uploads/
+results/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+credentials.json
+*.pem
+*.key
+
+# Docker
+docker-compose.override.yml
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Test
+.coverage
+htmlcov/
+.pytest_cache/
